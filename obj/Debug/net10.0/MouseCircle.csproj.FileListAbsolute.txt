@@ -1,0 +1,14 @@
+C:\Users\Steven\Downloads\MouseCircle\bin\Debug\net10.0\MouseCircle.exe
+C:\Users\Steven\Downloads\MouseCircle\bin\Debug\net10.0\MouseCircle.deps.json
+C:\Users\Steven\Downloads\MouseCircle\bin\Debug\net10.0\MouseCircle.runtimeconfig.json
+C:\Users\Steven\Downloads\MouseCircle\bin\Debug\net10.0\MouseCircle.dll
+C:\Users\Steven\Downloads\MouseCircle\bin\Debug\net10.0\MouseCircle.pdb
+C:\Users\Steven\Downloads\MouseCircle\obj\Debug\net10.0\MouseCircle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Steven\Downloads\MouseCircle\obj\Debug\net10.0\MouseCircle.AssemblyInfoInputs.cache
+C:\Users\Steven\Downloads\MouseCircle\obj\Debug\net10.0\MouseCircle.AssemblyInfo.cs
+C:\Users\Steven\Downloads\MouseCircle\obj\Debug\net10.0\MouseCircle.csproj.CoreCompileInputs.cache
+C:\Users\Steven\Downloads\MouseCircle\obj\Debug\net10.0\MouseCircle.dll
+C:\Users\Steven\Downloads\MouseCircle\obj\Debug\net10.0\refint\MouseCircle.dll
+C:\Users\Steven\Downloads\MouseCircle\obj\Debug\net10.0\MouseCircle.pdb
+C:\Users\Steven\Downloads\MouseCircle\obj\Debug\net10.0\MouseCircle.genruntimeconfig.cache
+C:\Users\Steven\Downloads\MouseCircle\obj\Debug\net10.0\ref\MouseCircle.dll
